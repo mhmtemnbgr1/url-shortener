@@ -1,0 +1,7 @@
+
+*.exe
+*.exe~
+__debug_bin
+
+
+vendor/
